@@ -1,0 +1,15 @@
+[Version]
+Signature="$Windows NT$"
+
+[NewRequest]
+Subject = "CN=Server01.contoso.com"
+KeyLength = 4096
+KeyAlgorithm = RSA
+HashAlgorithm = SHA256
+MachineKeySet = TRUE
+Exportable = TRUE
+RequestType = PKCS10
+KeyUsage = 0x86
+
+[RequestAttributes]
+CertificateTemplate = SubCA

@@ -1,0 +1,21 @@
+[Version]
+Signature= "$Windows NT$"
+
+[PolicyStatementExtension]
+Policies=AllIssuancePolicy
+Critical=0
+
+[AllIssuancePolicy]
+OID = 2.5.29.32.0
+URL="http://pki2.contoso.com/cps/cps.pdf"
+
+[BasicConstraintsExtension]
+Pathlength=0
+Critical=1
+
+[Certsrv_Server]
+RenewalKeyLength=4096
+RenewalValidityPeriodUnits=10
+RenewalValidityPeriod="Years"
+AlternateSignatureAlgorithm=0
+LoadDefaultTemplates=0
