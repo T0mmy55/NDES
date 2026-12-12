@@ -1,6 +1,7 @@
 <#
 .SYNOPSIS
     Deploys and configures the Contoso Enterprise Subordinate CA.
+	Windows Server 2022
 
 .DESCRIPTION
     Automates the installation and configuration of an Enterprise
@@ -420,11 +421,7 @@ if ($Phase -eq 2) {
     # -----------------------------------------------------------------
 
     Write-Step "Publishing CA certificate and CRL"
-<#
-    if (-not (Test-Path $PKIShare)) {
-        throw "PKI publication share is unavailable: $PKIShare"
-    }
-#>
+
     $CACertificates = Get-ChildItem `
         -Path $CertEnrollPath `
         -Filter "*.crt" `
